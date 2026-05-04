@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Ridge Theory Lead Scanner",
+  "version": "1.0",
+  "description": "Scans Indeed job listings for B2B outreach leads for Ridge Theory.",
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.indeed.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "host_permissions": ["*://*.indeed.com/*"]
+}

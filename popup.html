@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Ridge Theory Lead Scanner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Ridge Theory Leads</h1>
+    
+    <div class="actions">
+      <button id="scanBtn" class="primary-btn">Scan Indeed Jobs</button>
+      <div class="secondary-actions">
+        <button id="exportBtn" class="secondary-btn">Export CSV</button>
+        <button id="clearBtn" class="danger-btn">Clear Leads</button>
+      </div>
+    </div>
+
+    <div id="statusMessage" class="status"></div>
+
+    <div class="stats">
+      Total Leads: <span id="leadCount">0</span>
+    </div>
+
+    <div id="leadList" class="lead-list">
+      <!-- Leads will be injected here -->
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
